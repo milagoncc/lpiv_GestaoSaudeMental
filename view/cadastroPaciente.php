@@ -1,5 +1,5 @@
 <?php
-// Removido controle de sessão, agora acessa direto
+
 require_once "../processamento/funcoesBD.php";
 
 if ($_SERVER["REQUEST_METHOD"] === "POST") {
@@ -13,7 +13,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
         "senha"      => $_POST["senha"]
     ];
     cadastrarPaciente($dados);
-    // Redireciona direto para a lista após cadastrar
+
     header("Location: verPaciente.php?sucesso=cadastrado");
     exit;
 }
@@ -65,7 +65,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
                 <div class="card-body">
                     <h2 class="card-title text-center text-primary mb-4">Dados do Paciente</h2>
 
-                    <!-- Mensagem de sucesso, se vier da edição -->
+                    <!-- Mensagem de sucesso -->
                     <?php if (isset($_GET['sucesso']) && $_GET['sucesso'] === 'atualizado'): ?>
                         <div class="alert alert-success text-center">✅ Dados atualizados com sucesso!</div>
                     <?php endif; ?>

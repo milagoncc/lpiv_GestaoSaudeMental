@@ -40,7 +40,7 @@ function atualizarPaciente($dados) {
     $stmt->execute($dados);
 }
 
-// ✅ Função de exclusão original, apenas com tratamento de erro
+// exclusão com tratamento de erro
 function excluirPaciente($id) {
     $pdo = conectarBD();
     try {
@@ -172,7 +172,7 @@ function excluirAtendimento($id) {
     }
 }
 
-// NOVAS FUNÇÕES PARA PEGAR NOMES E IDs PARA OS SELECTS
+// PEGAR NOMES E IDs PARA OS SELECTS
 function listarPacientesSelect() {
     $pdo = conectarBD();
     $stmt = $pdo->query("SELECT id, nome, sobrenome FROM pacientes ORDER BY nome");

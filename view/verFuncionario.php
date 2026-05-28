@@ -49,7 +49,7 @@ $listaFuncionarios = listarFuncionarios();
                 <div class="card-body">
                     <h2 class="card-title text-center text-primary mb-4">Funcionários Cadastrados</h2>
 
-                    <!-- ✅ MENSAGENS -->
+                    <!-- MENSAGENS -->
                     <?php if (isset($_GET['sucesso']) && $_GET['sucesso'] === 'cadastrado'): ?>
                         <div class="alert alert-success text-center">✅ Funcionário cadastrado com sucesso!</div>
                     <?php endif; ?>
@@ -60,7 +60,7 @@ $listaFuncionarios = listarFuncionarios();
                         <div class="alert alert-success text-center">✅ Funcionário atualizado com sucesso!</div>
                     <?php endif; ?>
                     
-                    <!-- ❌ MENSAGEM DE ERRO -->
+                    <!--  ERRO -->
                     <?php if (isset($_GET['erro']) && $_GET['erro'] === 'vinculado'): ?>
                         <div class="alert alert-danger text-center">❌ NÃO É POSSÍVEL EXCLUIR! Este funcionário possui vínculos no sistema. Exclua os registros relacionados primeiro!</div>
                     <?php endif; ?>
@@ -95,7 +95,7 @@ $listaFuncionarios = listarFuncionarios();
                                         <a href="../processamento/acoes.php?excluir=funcionarios&id=<?= $funcionario['id'] ?>" class="btn btn-sm btn-outline-danger" onclick="return confirm('Tem certeza que deseja excluir?')">Excluir</a>
                                     </td>
                                 </tr>
-                                <!-- 📝 FORMULÁRIO DE EDIÇÃO -->
+                                <!--  EDIÇÃO -->
                                 <tr class="collapse" id="editar<?= $funcionario['id'] ?>">
                                     <td colspan="7">
                                         <form action="../processamento/acoes.php?acao=atualizarFuncionario" method="POST" class="p-3 border rounded bg-light">

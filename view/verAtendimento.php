@@ -1,7 +1,7 @@
 <?php
 require_once "../processamento/funcoesBD.php";
 $listaAtendimentos = listarAtendimentos();
-// Carrega listas para os selects de EDIÇÃO
+
 $listaPacientes = listarPacientesSelect();
 $listaProfissionais = listarProfissionaisSelect();
 ?>
@@ -52,7 +52,7 @@ $listaProfissionais = listarProfissionaisSelect();
                 <div class="card-body">
                     <h2 class="card-title text-center text-primary mb-4">Atendimentos Cadastrados</h2>
 
-                    <!-- ✅ MENSAGENS -->
+                    <!--  MENSAGENS -->
                     <?php if (isset($_GET['sucesso']) && $_GET['sucesso'] === 'cadastrado'): ?>
                         <div class="alert alert-success text-center">✅ Atendimento cadastrado com sucesso!</div>
                     <?php endif; ?>

@@ -49,7 +49,6 @@ $listaPacientes = listarPacientes();
                 <div class="card-body">
                     <h2 class="card-title text-center text-primary mb-4">Pacientes Cadastrados</h2>
 
-                    <!-- ✅ MENSAGENS -->
                     <?php if (isset($_GET['sucesso']) && $_GET['sucesso'] === 'cadastrado'): ?>
                         <div class="alert alert-success text-center">✅ Paciente cadastrado com sucesso!</div>
                     <?php endif; ?>
@@ -60,7 +59,6 @@ $listaPacientes = listarPacientes();
                         <div class="alert alert-success text-center">✅ Paciente atualizado com sucesso!</div>
                     <?php endif; ?>
                     
-                    <!-- ❌ MENSAGEM DE ERRO ESPECÍFICA COMO VOCÊ PEDIU -->
                     <?php if (isset($_GET['erro']) && $_GET['erro'] === 'vinculado'): ?>
                         <div class="alert alert-danger text-center">❌ NÃO É POSSÍVEL EXCLUIR! Este paciente possui atendimentos marcados no sistema. Exclua os atendimentos primeiro!</div>
                     <?php endif; ?>
@@ -89,12 +87,12 @@ $listaPacientes = listarPacientes();
                                     <td><?= $paciente["telefone"] ?></td>
                                     <td><?= $paciente["email"] ?></td>
                                     <td>
-                                        <!-- Botão para abrir o formulário de edição na mesma página -->
+                                        <!--  abrir o formulário de edição na mesma página -->
                                         <button class="btn btn-sm btn-outline-primary" data-bs-toggle="collapse" data-bs-target="#editar<?= $paciente['id'] ?>">Editar</button>
                                         <a href="../processamento/acoes.php?excluir=pacientes&id=<?= $paciente['id'] ?>" class="btn btn-sm btn-outline-danger" onclick="return confirm('Tem certeza que deseja excluir?')">Excluir</a>
                                     </td>
                                 </tr>
-                                <!-- 📝 Formulário de edição que aparece ao clicar no botão -->
+                                <!-- Formulário de edição que aparece ao clicar no botão -->
                                 <tr class="collapse" id="editar<?= $paciente['id'] ?>">
                                     <td colspan="6">
                                         <form action="../processamento/acoes.php?acao=atualizarPaciente" method="POST" class="p-3 border rounded bg-light">

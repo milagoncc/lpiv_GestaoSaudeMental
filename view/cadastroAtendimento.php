@@ -1,14 +1,13 @@
 <?php
 require_once "../processamento/funcoesBD.php";
 
-// Pegar lista de pacientes e profissionais para exibir nos selects
 $listaPacientes = listarPacientesSelect();
 $listaProfissionais = listarProfissionaisSelect();
 
 if ($_SERVER["REQUEST_METHOD"] === "POST") {
     $dados = [
-        "id_paciente"      => $_POST["id_paciente"], // vem do select
-        "id_profissional"  => $_POST["id_profissional"], // vem do select
+        "id_paciente"      => $_POST["id_paciente"], 
+        "id_profissional"  => $_POST["id_profissional"], 
         "data_atendimento" => $_POST["data_atendimento"],
         "descricao"        => $_POST["descricao"]
     ];
@@ -70,7 +69,6 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
 
                     <form action="" method="POST">
                         <div class="row g-3">
-                            <!-- ✅ AGORA É LISTA DE NOMES, NÃO MAIS ID DIGITADO -->
                             <div class="col-md-6">
                                 <label class="form-label">Paciente:</label>
                                 <select name="id_paciente" class="form-select" required>

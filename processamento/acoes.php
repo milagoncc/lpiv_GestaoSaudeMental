@@ -41,7 +41,7 @@ if (isset($_GET['acao']) && $_GET['acao'] === 'sair') {
 }
 
 // ==============================================
-// AÇÕES DE CADASTRO E ATUALIZAÇÃO
+// CADASTRO E ATUALIZAÇÃO
 // ==============================================
 if ($_SERVER["REQUEST_METHOD"] === "POST" && isset($_GET['acao'])) {
     $acao = $_GET['acao'];
@@ -134,7 +134,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST" && isset($_GET['acao'])) {
 }
 
 // ==============================================
-// AÇÕES DE EXCLUSÃO
+// EXCLUSÃO
 // ==============================================
 if (isset($_GET['excluir'])) {
     $tabela = $_GET['excluir'];

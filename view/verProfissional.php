@@ -49,7 +49,7 @@ $listaProfissionais = listarProfissionais();
                 <div class="card-body">
                     <h2 class="card-title text-center text-primary mb-4">Profissionais Cadastrados</h2>
 
-                    <!-- ✅ MENSAGENS -->
+                    <!--  MENSAGENS -->
                     <?php if (isset($_GET['sucesso']) && $_GET['sucesso'] === 'cadastrado'): ?>
                         <div class="alert alert-success text-center">✅ Profissional cadastrado com sucesso!</div>
                     <?php endif; ?>
@@ -60,7 +60,7 @@ $listaProfissionais = listarProfissionais();
                         <div class="alert alert-success text-center">✅ Profissional atualizado com sucesso!</div>
                     <?php endif; ?>
                     
-                    <!-- ❌ MENSAGEM DE ERRO -->
+                    <!-- MENSAGEM DE ERRO -->
                     <?php if (isset($_GET['erro']) && $_GET['erro'] === 'vinculado'): ?>
                         <div class="alert alert-danger text-center">❌ NÃO É POSSÍVEL EXCLUIR! Este profissional possui atendimentos marcados. Exclua os atendimentos primeiro!</div>
                     <?php endif; ?>
@@ -95,7 +95,7 @@ $listaProfissionais = listarProfissionais();
                                         <a href="../processamento/acoes.php?excluir=profissionais&id=<?= $profissional['id'] ?>" class="btn btn-sm btn-outline-danger" onclick="return confirm('Tem certeza que deseja excluir?')">Excluir</a>
                                     </td>
                                 </tr>
-                                <!-- 📝 FORMULÁRIO DE EDIÇÃO -->
+                                <!-- FORMULÁRIO DE EDIÇÃO -->
                                 <tr class="collapse" id="editar<?= $profissional['id'] ?>">
                                     <td colspan="7">
                                         <form action="../processamento/acoes.php?acao=atualizarProfissional" method="POST" class="p-3 border rounded bg-light">
