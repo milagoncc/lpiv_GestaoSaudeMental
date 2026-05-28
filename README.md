@@ -32,7 +32,7 @@ Sistema web desenvolvido para gerenciar o cadastro de pacientes, funcionários, 
 ---
 
 ## Estrutura do Banco de Dados
-Script disponível na pasta `bd/` ou abaixo:
+Script 
 
 ```sql
 CREATE DATABASE IF NOT EXISTS clinica_renascer;
